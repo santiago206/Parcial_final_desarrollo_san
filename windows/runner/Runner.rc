@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "parcial_3" "\0"
+            VALUE "FileDescription", "tecnar_wsp" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "parcial_3" "\0"
+            VALUE "InternalName", "tecnar_wsp" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2023 com.example. All rights reserved." "\0"
-            VALUE "OriginalFilename", "parcial_3.exe" "\0"
-            VALUE "ProductName", "parcial_3" "\0"
+            VALUE "OriginalFilename", "tecnar_wsp.exe" "\0"
+            VALUE "ProductName", "tecnar_wsp" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END
